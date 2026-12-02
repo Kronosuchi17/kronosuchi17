@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Kronosuchi17/kronosuchi17/main/assets/header-red-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Kronosuchi17/kronosuchi17/main/assets/header-red-light.svg">
-    <img alt="Portfólio de Diego Silveira, estudante de ADS com foco em back-end, Python, SQL e APIs." src="https://raw.githubusercontent.com/Kronosuchi17/kronosuchi17/main/assets/header-red-light.svg" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Kronosuchi17/kronosuchi17/main/assets/header-blue-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Kronosuchi17/kronosuchi17/main/assets/header-blue-light.svg">
+    <img alt="Portfólio azul e verde de Diego Silveira, estudante de ADS com foco em back-end, Python, SQL e APIs." src="https://raw.githubusercontent.com/Kronosuchi17/kronosuchi17/main/assets/header-blue-light.svg" width="100%">
   </picture>
 </p>
 
@@ -31,7 +31,7 @@ Tenho conhecimento intermediário em Python e bancos de dados. Nos meus projetos
 ## `$ projects --featured`
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Kronosuchi17/kronosuchi17/main/assets/project-cards-red.svg" alt="Cartões vermelhos e pretos dos projetos EduTrack, Sistema Escolar e Mural de Avisos, com descrição e tecnologias de cada um." width="100%">
+  <img src="https://raw.githubusercontent.com/Kronosuchi17/kronosuchi17/main/assets/project-cards-blue-green.svg" alt="Cartões azuis e verdes dos projetos EduTrack, Sistema Escolar e Mural de Avisos, com descrição e tecnologias de cada um." width="100%">
 </p>
 
 ### 01 · [EduTrack](https://github.com/Kronosuchi17/edutrack-docker)
